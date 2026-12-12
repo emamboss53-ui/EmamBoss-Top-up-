@@ -14,7 +14,7 @@ var telegram_channel_link = "telegram channel link";
 var telegram_group_link = "telegram group link";
 
 // =======================================================
-// YOUTUBE CHANNEL LINK
+// YOUTUBE CHANNEL LINKhttps://youtube.com/@emamboss-2.0?si=G86ER9XUxGkpZ9UW
 // =======================================================
 var youtube_channel_link = "YouTube channel link";
 
